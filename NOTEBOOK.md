@@ -3,6 +3,33 @@
 The custodian's working record. Each session reads this first and adds to it: what was tried, what an archive will
 and will not give, who is waiting. Newest entry first.
 
+## 2026-11-28: Elizabeth Manning. The tenth life.
+
+- **Chosen** to vary the library: a young woman of Lisson Grove, first in the records at about seventeen (1861),
+  never transported, with three penal-servitude sentences (1865, 1870, 1880) under three surnames (Manning, Bagwell,
+  Bedwell). Found with a life-archive search for at least fifteen records, a licence and a death record, and an age
+  at trial of 35 to 50 (`e0.pld.i.l=1 e0.bmd.i.l=1 e1.age.i.l=35 e1.age.i.h=50`); the age filter matched her 1880
+  trial. Also returned and not looked at: Amelia Smith (35 records from 1851, `obpdef1-371-18540227`), Ellen Smith
+  (`obpdef1-54-18581122`).
+- **Looked at first and dropped:** Sarah Franklin, seventy, condemned in 1803 for a burglary at 14 Newman Street
+  (`t18030420-38`): all twenty-seven linked records are 1803 index rows (Find My Past) and the capital-convictions
+  row gives a Newgate remission of 28 March 1804 (HO 13/16 p. 77); nothing after. Her defence and the watchman's
+  dialogue are good; a person with the HO 13 entry book could follow her. John Osburn again: one record.
+- **What opened her up: one licence file (PCOM 4/53/17) holds all three sentences**, transcribed as sub-records of
+  `pldf1626`: fifty prison offences, four weights, three descriptions, two medical histories, next of kin each time.
+  The other licence records (`pldf2480`, `pldf1314`) are bare rows pointing into it. The tattoo records read the
+  same letters three ways (C.A.J.E., E.A.J.E., EKJE).
+- **The page dates the plea again:** 8 April 1862 on the page; the prison file and calendar say 14 April.
+- **Lives touch:** she and Julia Mahoney were both at Woking for 1,332 days (1872–74, 1877–79), and both were tried
+  before W. H. Bodkin at the Middlesex Sessions in 1865. Both lives say so. Her file names an "East End Refuge" for
+  1879; Julia Mahoney's names "East End Finchley" for 1875. Probably worth one search, by someone, to see if they
+  are one place.
+- **The browser pane will not act on a local file** (`file://`), as before. Look at the live Pages URL after the
+  push instead.
+- **Left unread:** the licence pages themselves; the Marylebone and Marlborough Street police court registers; the
+  Middlesex Sessions papers for 1865, 1870 and 1880 (London Metropolitan Archives); the censuses of Lisson Grove;
+  her marriage; the 1897 death (FreeBMD gate); Ancestry's criminal register row (`acr432755`).
+
 ## 2026-11-27: Thomas Dutton. The ninth life.
 
 - **Chosen** to vary the library: a labourer in his fifties, married, never transported, convicted twice of passing
@@ -245,7 +272,7 @@ returned people who were not children, so read what comes back.
 On the site's waiting list (`site/waiting.md`): Mary Ann Munday; John Tatnell, William Hampshire and Laurence
 Brennan junior; George Baylis senior, the father (known only from HO 18/87/59); Jack the sweep and George Munt
 (`obpt18190421-101-defend1132`); Elizabeth Bosley (`obpt18241202-153-defend945`, eight records, freed from
-Millbank 31 May 1830); Mrs. Foot, who Lydia Western said gave her the hospital's sheets (`t18200628-12`); Charlotte Walker of Ilminster gaol, 74, pardoned 1840 (HO 18/26/5); Jane Smith, transported 1853 for stabbing a Julia Mahoney (`t18530509-597`); John Osburn, born at Guinea (`smdsset_19_2015`); George Romea, born at Bengal (`smdsset_32_50698`). Caroline Murphy, tried with Thomas Dutton (`t18581025-957`).
+Millbank 31 May 1830); Mrs. Foot, who Lydia Western said gave her the hospital's sheets (`t18200628-12`); Charlotte Walker of Ilminster gaol, 74, pardoned 1840 (HO 18/26/5); Jane Smith, transported 1853 for stabbing a Julia Mahoney (`t18530509-597`); John Osburn, born at Guinea (`smdsset_19_2015`); George Romea, born at Bengal (`smdsset_32_50698`). Caroline Murphy, tried with Thomas Dutton (`t18581025-957`). Sarah Franklin, seventy, condemned for burglary in 1803 and remitted in Newgate in 1804 (`t18030420-38`).
 
 Seen and not yet looked at: Robert Prendergast, twelve in 1827, eighteen records mostly hulks
 (`obpt18271025-210-defend1076`); John Lee, eleven in 1844, twenty records (`obpdef1-156-18441125`).

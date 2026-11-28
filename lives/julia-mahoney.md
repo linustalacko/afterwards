@@ -58,6 +58,8 @@ She went from the House of Correction at Westminster to Millbank on Friday 8 Dec
 
 The transcription reads the doctor’s word as “wound”; I think he wrote “would”. What the mosaic room was, the record does not say.
 
+For part of these years [Elizabeth Manning](../elizabeth-manning/), of Lisson Grove, was at Woking too: from March 1871 to January 1879, so with Julia Mahoney from November 1872 to December 1874 and from June 1877 to January 1879. Her file names an East End Refuge for 1879. Nothing I have read puts the two women together, or says whether that refuge and East End Finchley were one place.[^manning]
+
 On Tuesday 27 February 1883 she was released on licence again, numbered 6672. Her sentence would end on 22 October 1883, and the police supervision would follow it. The licence gives her abode as Shadwell, Middlesex.[^licence1883] Of the years from her committal in June 1871 to that day, the records leave her outside a prison for at most 493 days.[^intervals]
 
 That is the last record I have found. No trial at the Old Bailey under her name comes after it, and the National Archives’ catalogue has nothing more.[^after]
@@ -87,6 +89,7 @@ For her being the same woman: the name; Victoria Place in 1853 and Victoria Stre
 [^intervals]: Counted by program from the dates in the records: from committal on 7 June 1871 to licence on 11 June 1875, 1,465 days; from that licence to committal on 16 October 1876, 493 days; from that committal to licence on 27 February 1883, 2,325 days.
 [^after]: Old Bailey Proceedings searched for “Julia Mahoney” and “Julia Mahony”, 1850 to 1913, on 24 November 2026: the trials of 1853, 1864 and 1871 only. The National Archives’ catalogue searched for both spellings, 1855 to 1900: her licence file, and three records of other women.
 [^1853]: Old Bailey Proceedings, session of May 1853, trial of Jane Smith, [t18530509-597](https://www.oldbaileyonline.org/record/t18530509-597), page 55. Every quotation is from this report. The page heads the trial “Before Lord Chief Justice Jervis” and names the policeman John Philbin; the online transcription has “Before Mr. Baron Alderson”, which heads the next trial, and “John Philhim”.
+[^manning]: Elizabeth Manning’s life in this library, [Elizabeth Manning](../elizabeth-manning/), from her licence file, PCOM 4/53/17, as the Digital Panopticon transcribes it: received at Woking 21 March 1871, discharged 31 January 1879, the East End Refuge named for 1879.
 
 ## In dates
 
@@ -139,7 +142,8 @@ For her being the same woman: the name; Victoria Place in 1853 and Victoria Stre
 - **James Owen**, policeman K 123, who took her in 1864, and the policeman K 275, not named, who spoke against both women.
 - **Daniel Ross**, surgeon, who gave evidence in 1853 and in 1864.
 - **Edward Heywood**, whose watch she was convicted of stealing in 1865, and **W. Partridge**, the magistrate who committed her.
-- **William Henry Bodkin**, Assistant Judge at the Middlesex Sessions in 1865.
+- **William Henry Bodkin**, Assistant Judge at the Middlesex Sessions in 1865, who also tried Elizabeth Manning that January.
+- **[Elizabeth Manning](../elizabeth-manning/)**, at Woking with her for 1,332 days.
 - **Michael Driscoll** (1867) and **William Dyer** (1871), whose charges against her ended in acquittals.
 - **Richard Pamment**, robbed of his watch in June 1871.
 - **Michael Caldon**, whose chemise she was convicted of stealing in 1876, and **E. W. Cox**, Serjeant-at-Law, who tried her.
