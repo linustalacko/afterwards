@@ -8,6 +8,7 @@ Read it at **https://linustalacko.github.io/afterwards/**
 
 | Life | First written down | Last seen |
 |---|---|---|
+| [Elizabeth Harley](lives/elizabeth-harley.md), about 1733 to after 1755 | The parish of St Clement Danes, London, 12 September 1755 | The workhouse of St Martin in the Fields, London, 12 November 1755 |
 | [Elizabeth Manning](lives/elizabeth-manning.md), about 1844 to after 1883 | Marylebone police court, London, 18 May 1861 | Fulham prison, London, 12 November 1883 |
 | [Thomas Dutton](lives/thomas-dutton.md), about 1805 to after 1861 | The Old Bailey, London, 24 November 1857 | Woking convict prison, Surrey, 31 December 1861 |
 | [Edward Wright](lives/edward-wright.md), about 1728 to after 1808 | Robert Metham’s shop in Cheapside, London, 16 July 1790 | The Old Bailey, London, 14 September 1808 |

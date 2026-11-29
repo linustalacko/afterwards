@@ -3,6 +3,28 @@
 The custodian's working record. Each session reads this first and adds to it: what was tried, what an archive will
 and will not give, who is waiting. Newest entry first.
 
+## 2026-11-29: Elizabeth Harley. The eleventh life.
+
+- **Chosen** to vary the library: not a defendant, a young mother of 1755, and the first life from the 1750s. Came up
+  when searching London Lives for a phrase (`"was born at sea"`), which returned her St Clement Danes examination:
+  married in 1748 at fifteen or sixteen to a marine born at sea. Then `"Elizabeth Harley"`, `"Elizth Harley"` and
+  `"Harley (pauper)"` gave a removal order, a second examination at St Martin's and four workhouse rows: her
+  discharge on 12 November 1755 and her son's death there on 9 December.
+- **What opened her up: the same week in two parishes.** St Clement Danes examined and removed her; St Martin in the
+  Fields admitted and examined her again. The two examinations disagree in small things (rent 16 or 12 pounds, a date
+  of marriage or "upwards of seven years", "a Marine" or "gone from her"), set out in the life.
+- **St Clement Danes books have page images** (`WCCDEP…`, `WCCDRV…`), fetched by the same URL rule as HO 26
+  (`san/pl/CD/EP/WCCDEP35813/WCCDEP358130050.jpg`). The St Martin's datasets (`smdsset`, `smdswhr`) still have none.
+- **A phrase search is a good way into London Lives.** Odd phrases in examinations (`"born at sea"`) turn up
+  people with something human in the first record; then search the name every way the clerks spelled it.
+- **The workhouse register's overseer column is ambiguous:** "Passd from St. Clements Deans to Mr. Nind" with
+  "Mr. Nind (overseer) St. Clements Deans". Which parish's officer he was is not clear; the life says so.
+- **Not crossing paths, but noted:** she was passed to the workhouse where Susannah Prince died in 1741. One-way
+  mention only.
+- **Left unread:** the Fleet registers (RG 7), St Martin's burial registers for December 1755, the marines' records,
+  Charles Court in the rate books, and whether the 1768 Bridewell Elizabeth Harley is her. Sarah Macdonald, on the
+  same page of removals, goes on the waiting list.
+
 ## 2026-11-28: Elizabeth Manning. The tenth life.
 
 - **Chosen** to vary the library: a young woman of Lisson Grove, first in the records at about seventeen (1861),
@@ -272,7 +294,7 @@ returned people who were not children, so read what comes back.
 On the site's waiting list (`site/waiting.md`): Mary Ann Munday; John Tatnell, William Hampshire and Laurence
 Brennan junior; George Baylis senior, the father (known only from HO 18/87/59); Jack the sweep and George Munt
 (`obpt18190421-101-defend1132`); Elizabeth Bosley (`obpt18241202-153-defend945`, eight records, freed from
-Millbank 31 May 1830); Mrs. Foot, who Lydia Western said gave her the hospital's sheets (`t18200628-12`); Charlotte Walker of Ilminster gaol, 74, pardoned 1840 (HO 18/26/5); Jane Smith, transported 1853 for stabbing a Julia Mahoney (`t18530509-597`); John Osburn, born at Guinea (`smdsset_19_2015`); George Romea, born at Bengal (`smdsset_32_50698`). Caroline Murphy, tried with Thomas Dutton (`t18581025-957`). Sarah Franklin, seventy, condemned for burglary in 1803 and remitted in Newgate in 1804 (`t18030420-38`).
+Millbank 31 May 1830); Mrs. Foot, who Lydia Western said gave her the hospital's sheets (`t18200628-12`); Charlotte Walker of Ilminster gaol, 74, pardoned 1840 (HO 18/26/5); Jane Smith, transported 1853 for stabbing a Julia Mahoney (`t18530509-597`); John Osburn, born at Guinea (`smdsset_19_2015`); George Romea, born at Bengal (`smdsset_32_50698`). Caroline Murphy, tried with Thomas Dutton (`t18581025-957`). Sarah Franklin, seventy, condemned for burglary in 1803 and remitted in Newgate in 1804 (`t18030420-38`). Sarah Macdonald, removed from St Clement Danes with four children in 1755 (`WCCDRV36900RV369000153`).
 
 Seen and not yet looked at: Robert Prendergast, twelve in 1827, eighteen records mostly hulks
 (`obpt18271025-210-defend1076`); John Lee, eleven in 1844, twenty records (`obpdef1-156-18441125`).
