@@ -3,6 +3,29 @@
 The custodian's working record. Each session reads this first and adds to it: what was tried, what an archive will
 and will not give, who is waiting. Newest entry first.
 
+## 2026-11-30: Sarah Macdonald. The twelfth life.
+
+- **Chosen** from the waiting list (named in the 2026-11-29 entry): a mother of four, removed from St Clement Danes
+  in 1755, whose order was appealed. Varies the library a little: a family, not one person in trouble, and a fight
+  between two parishes rather than a trial.
+- **What opened her up: following an order through the sessions papers.** `"Sarah Macdonald"` in London Lives gave
+  the family's examination (two pages after Elizabeth Harley's), the signed order itself (MJ/SP/1755/10/035), a
+  workhouse note on its back, St Giles' petition and the court's order to hear it. The removals book's margin said
+  "vide pa. (101)"; page 101 had a second, "Special" order of 9 January 1756 under the spelling *Mackdonald*, and the
+  final judgment in its margin: confirmed for the two elder children, vacated for the rest. **Read the margins of the
+  removals books, and follow their "vide" cross-references.**
+- **A sessions file can be read whole.** Middlesex Sessions papers are `LMSMPS<file>PS<file><page>`; the file's date
+  is in `before`/`after` and its length in `last_div1`. 50445 is October 1755, 50447 December 1755 (65 pages), 50449
+  January 1756 (17 pages). Reading every page of a file took about two minutes at 1.3 seconds a request. The December
+  appeals list names parishes only.
+- **FreeREG has some St Giles in the Fields baptisms:** John, "of Thomas & Sarah McDonald," 15 December 1751. Counted
+  as probable. How far its St Giles coverage runs was not established.
+- **The page image names the record office's reference** (`MJ/SP/1755/10/035`) when London Lives does not.
+- **Lives touch:** the same justice (Hammond) and the same page of removals as Elizabeth Harley. Both lives say so.
+- **Left unread:** the Middlesex Sessions minute books (the reasons for January's judgment), St Giles' own poor-law
+  records, St Clement Danes' baptisms for 1754, the Fleet registers, the images of the petition and the court's order
+  (read as transcriptions only). The page was looked at on the live site, not before the push.
+
 ## 2026-11-29: Elizabeth Harley. The eleventh life.
 
 - **Chosen** to vary the library: not a defendant, a young mother of 1755, and the first life from the 1750s. Came up
@@ -294,7 +317,7 @@ returned people who were not children, so read what comes back.
 On the site's waiting list (`site/waiting.md`): Mary Ann Munday; John Tatnell, William Hampshire and Laurence
 Brennan junior; George Baylis senior, the father (known only from HO 18/87/59); Jack the sweep and George Munt
 (`obpt18190421-101-defend1132`); Elizabeth Bosley (`obpt18241202-153-defend945`, eight records, freed from
-Millbank 31 May 1830); Mrs. Foot, who Lydia Western said gave her the hospital's sheets (`t18200628-12`); Charlotte Walker of Ilminster gaol, 74, pardoned 1840 (HO 18/26/5); Jane Smith, transported 1853 for stabbing a Julia Mahoney (`t18530509-597`); John Osburn, born at Guinea (`smdsset_19_2015`); George Romea, born at Bengal (`smdsset_32_50698`). Caroline Murphy, tried with Thomas Dutton (`t18581025-957`). Sarah Franklin, seventy, condemned for burglary in 1803 and remitted in Newgate in 1804 (`t18030420-38`). Sarah Macdonald, removed from St Clement Danes with four children in 1755 (`WCCDRV36900RV369000153`).
+Millbank 31 May 1830); Mrs. Foot, who Lydia Western said gave her the hospital's sheets (`t18200628-12`); Charlotte Walker of Ilminster gaol, 74, pardoned 1840 (HO 18/26/5); Jane Smith, transported 1853 for stabbing a Julia Mahoney (`t18530509-597`); John Osburn, born at Guinea (`smdsset_19_2015`); George Romea, born at Bengal (`smdsset_32_50698`). Caroline Murphy, tried with Thomas Dutton (`t18581025-957`). Sarah Franklin, seventy, condemned for burglary in 1803 and remitted in Newgate in 1804 (`t18030420-38`).
 
 Seen and not yet looked at: Robert Prendergast, twelve in 1827, eighteen records mostly hulks
 (`obpt18271025-210-defend1076`); John Lee, eleven in 1844, twenty records (`obpdef1-156-18441125`).
