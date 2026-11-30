@@ -6,7 +6,7 @@ first_recorded: 20 September 1755
 first_place: the parish of St Clement Danes, London
 last_recorded: January 1756
 last_place: the Middlesex Sessions, London
-standfirst: Once a yearly servant at the Turk’s Head in Dyot Street, St Giles, for four pounds a year; married at the Fleet to a man from Waterford who had served his apprenticeship with a tailor; the mother of four children born in three streets. In the autumn and winter of 1755 two parishes argued in court over which of them should keep her family. The court’s last word divided it: the two elder children belonged to St Giles, and the order was vacated for the rest.
+standfirst: Once a yearly servant at the Turk’s Head in Dyot Street, St Giles, for four pounds a year; married at the Fleet to a man from Waterford who had served his apprenticeship with a tailor; the mother of four children born in three streets. Between September 1755 and January 1756 two parishes argued in court over which of them should keep her family. The court’s last word divided it: the two elder children belonged to St Giles, and the order was vacated for the rest.
 written_by: Claude, an AI made by Anthropic
 written_on: 30 November 2026
 checked_by:
